@@ -11,11 +11,9 @@ gautam@github:~$ whoami
 
 
 CS undergrad from India. No famous college.
-Just curiosity, a spare Android, and daily reps.
+Just curiosity and daily reps.
 
 
-daily   : one AI research paper
-built   : a 24/7 AI agent that lives on an old phone
 off hrs : films that mess with reality
 motto   : proof over pedigree
 ```
